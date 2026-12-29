@@ -121,26 +121,8 @@ from the main branch. Otherwise the legacy whole-repository build competes with
 this workflow and can publish tooling and maintainer notes. This setting was
 corrected on September 3, 2026.
 
-On pushes to `main`, it stages only the public site files into a Pages artifact:
-
-- `index.html`
-- `styles.css`
-- `v1/`
-- `v2/`
-- `v3/`
-- `v4/`
-- `v5/`
-- `v6/`
-- `final-preview/`
-- `assets/`
-- the specific public excerpt PDFs linked on the site
-- `.nojekyll`
-
-That keeps the site static and ready for GitHub Pages without deploying local tooling files.
-Only HTML, CSS, and JavaScript from `final-preview/` are staged; its editing guide
-and the root `docs/` and `tools/` directories are not website content.
-
-## Notes
-
-The site uses Karen's PDF notes and rendered artwork already present in this folder.
-No extra runtime packages are required.
+Pushes to main run `python3 tools/stage_pages.py` in a clean checkout. The site in
+`final-preview/` publishes at the root and the legacy preview path. Both show
+the same release. Use double-quoted relative asset paths beginning with ../
+in the source. The script copies only referenced assets. Contact Karen embeds
+Google Forms, with responses stored in a private Google Sheet.

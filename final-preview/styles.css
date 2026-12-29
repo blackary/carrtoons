@@ -1155,3 +1155,12 @@ p {
     background: var(--white);
   }
 }
+
+.contact {
+  max-width: 760px;
+  padding-block: 2rem;
+  text-align: center;
+}
+
+.contact a { text-decoration: underline; }
+.contact iframe { display: block; margin-top: 1rem; border: 0; }

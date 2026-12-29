@@ -53,6 +53,7 @@
         <p><strong>CarrToons</strong><span>Tools to Help Kids Become Wise</span></p>
         <nav aria-label="Footer navigation">
           ${navigation.map(({ label, href }) => `<a href="${href}">${label}</a>`).join("")}
+          <a href="contact.html">Contact Karen</a>
         </nav>
         <p class="footer-verse">Proverbs 4:7</p>
       </div>`;
