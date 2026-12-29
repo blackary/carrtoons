@@ -1,12 +1,12 @@
 # CarrToons
 
-Static website prototype for Karen Carr's CarrToons project.
+Static website for Karen Carr's CarrToons project.
 
-The site is plain HTML, CSS, JavaScript, image assets, and PDFs. There is no build step.
+The site is plain HTML, CSS, JavaScript, image assets, and PDFs. The production build uses Python 3 and Node.js.
 
 ## Final preview
 
-`final-preview/` is the current four-page proposal based on Karen's written feedback. It combines
+`final-preview/` is the source for the five-page site based on Karen's written feedback. It combines
 the bright multipage structure she preferred with her original homepage picture arrangement,
 clear free-resource language, a modest biography, and honest labels for unfinished work.
 
@@ -14,12 +14,13 @@ clear free-resource language, a modest biography, and honest labels for unfinish
 - Books: `final-preview/books.html`
 - About Karen: `final-preview/about.html`
 - Other Resources: `final-preview/resources.html`
+- Contact: `final-preview/contact.html`
 - Shared editable book and resource data: `final-preview/content.js`
 - Editing guide: `final-preview/EDITING.md`
 
 Karen's September wording, correct Wise Child preface, and current complete Wise Child Book
 are included. The Word of God collection lists all seven chapter titles, with download links
-only for the two supplied finished chapters. Outstanding files, contact, and domain handoff
+only for the two supplied finished chapters. Outstanding files and launch notes
 are recorded in `docs/karen-handoff.md` (not published in the Pages artifact).
 
 The new book downloads live in `assets/books/`, which is deployed automatically. To regenerate
@@ -124,5 +125,5 @@ corrected on September 3, 2026.
 Pushes to main run `python3 tools/stage_pages.py` in a clean checkout. The site in
 `final-preview/` publishes at the root and the legacy preview path. Both show
 the same release. Use double-quoted relative asset paths beginning with ../
-in the source. The script copies only referenced assets. Contact Karen embeds
+in the source. The build renders complete HTML and copies referenced assets. Contact Karen embeds
 Google Forms, with responses stored in a private Google Sheet.

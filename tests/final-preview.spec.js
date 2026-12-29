@@ -74,7 +74,7 @@ test.describe("CarrToons final preview", () => {
     await expect(page.locator(".chapter-pending")).toHaveCount(5);
     await expect(page.locator('.chapter-pending a')).toHaveCount(0);
     await expect(page.locator('#word-of-god .document-links a').first()).toHaveAttribute(
-      'href', '../1%20Preface%20.pdf'
+      'href', '../assets/books/word-of-god-preface.pdf'
     );
     await expect(page.locator('#wise-child .document-links a').last()).toHaveAttribute(
       'href', '../assets/books/the-wise-child-book-preface.pdf'
@@ -127,9 +127,20 @@ test.describe("CarrToons final preview", () => {
     }
 
     await page.goto(`${PREVIEW_URL}/index.html`, { waitUntil: "networkidle" });
-    await expect(page.locator(".collage-mobile")).toBeVisible();
-    await expect(page.locator(".collage-wide")).toBeHidden();
+    await expect(page.locator(".collage-wide img")).toBeVisible();
 
     await context.close();
   });
+});
+
+test("narrow phones retain both chapter illustrations and labeled downloads", async ({page}) => {
+  await page.setViewportSize({width: 360, height: 780});
+  await page.goto(`${PREVIEW_URL}/books.html`);
+  await expect(page.locator(".book-art-spread img:visible")).toHaveCount(2);
+  for (const link of await page.locator('.document-links a').all()) {
+    await expect(link).toHaveAttribute("href", /^\.\.\/assets\/books\/[a-z-]+\.pdf$/);
+    await expect(link).toContainText(/[\d.]+ (KB|MB) PDF/);
+  }
+  await page.getByRole('link', {name: 'Contact Karen'}).click();
+  await expect(page.locator('iframe')).toHaveAttribute('title', 'Send Karen a message');
 });

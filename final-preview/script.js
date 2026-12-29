@@ -33,10 +33,11 @@
         <nav class="site-nav" aria-label="Primary navigation">
           ${link(navigation[0])}
           ${link(navigation[1])}
-          <a class="brand" href="index.html" aria-label="CarrToons home">
+          <a class="brand" href="index.html">
             <strong>CarrToons</strong>
             <span>Tools to Help Kids Become Wise</span>
             <small>Proverbs 4:7</small>
+            <span class="visually-hidden">Home</span>
           </a>
           ${link(navigation[2])}
           ${link(navigation[3])}

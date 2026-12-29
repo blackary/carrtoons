@@ -1,6 +1,6 @@
 # Editing the CarrToons preview
 
-This site has no build step. It is plain HTML, CSS, and JavaScript.
+Preview the HTML, CSS and JavaScript here. Production runs `python3 tools/stage_pages.py` with Node.js installed to render the complete HTML for GitHub Pages.
 
 ## Change books, downloads, and future resources
 
@@ -34,7 +34,7 @@ Files under `assets/` are included in deployment automatically. No workflow edit
 
 1. Put images in `assets/` and new PDFs in `assets/books/`.
 2. Add or update the matching `src`, `alt`, or `href` in `content.js` or the relevant page.
-3. Add new root-level PDFs to `.github/workflows/pages.yml` so GitHub Pages publishes them.
+3. Use double-quoted paths like `"../assets/books/context.pdf"` and include the file size in the label. The build copies linked files automatically.
 
 Every image needs useful `alt` text describing what the image shows.
 

@@ -13,22 +13,22 @@ window.carrtoonsContent = {
       note: "Each chapter is a free resource for families and teachers. The remaining chapters will be posted here in their finished editions.",
       images: [
         {
-          src: "../assets/renders/word-of-god.png",
+          src: "../assets/site/word-of-god.webp",
           alt: "Illustrated page from The Word of God chapter",
         },
         {
-          src: "../assets/renders/context.png",
+          src: "../assets/site/context.webp",
           alt: "Illustrated page from the Context chapter",
         },
       ],
-      links: [{ label: "Read the preface", href: "../1%20Preface%20.pdf" }],
+      links: [{ label: "Read the preface (248 KB PDF)", href: "../assets/books/word-of-god-preface.pdf" }],
       chapterHeading: "The seven chapters",
       chapters: [
         {
-          label: "The Word of God",
-          href: "../1%20The%20Word%20of%20God%20%20WPDF.pdf",
+          label: "The Word of God (8.5 MB PDF)",
+          href: "../assets/books/the-word-of-god.pdf",
         },
-        { label: "Context", href: "../2%20Context.pdf" },
+        { label: "Context (14.7 MB PDF)", href: "../assets/books/context.pdf" },
         {
           label: "The Meaning of Words",
           status: "Coming soon",
@@ -53,13 +53,13 @@ window.carrtoonsContent = {
       note: "Read the whole book, or begin with the story of how it came to be. Both downloads are free. An update to page 51 (the ant lesson) is still to come.",
       images: [
         {
-          src: "../assets/renders/wise-child-wisdom.png",
-          alt: "Page 3 of The Wise Child Book: a wise child and a foolish child, with their parents",
+          src: "../assets/site/readers.webp",
+          alt: "Two children reading an open Bible together",
         },
       ],
       links: [
         { label: "Read the whole book (45 MB PDF)", href: "../assets/books/the-wise-child-book.pdf" },
-        { label: "Read the preface", href: "../assets/books/the-wise-child-book-preface.pdf" },
+        { label: "Read the preface (433 KB PDF)", href: "../assets/books/the-wise-child-book-preface.pdf" },
       ],
     },
     {
@@ -73,7 +73,7 @@ window.carrtoonsContent = {
       note: "The lesson will be posted here when Karen's finished file is ready.",
       images: [
         {
-          src: "../assets/crops/temptation-cover-clean.png",
+          src: "../assets/site/temptation.webp",
           alt: "Cover drawing for Temptation: A First Lesson",
         },
       ],
